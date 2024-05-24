@@ -3,7 +3,9 @@
 ## Key Strengths and Development Goals
 
 Jed: strength lies in effective communication within the team. He can facilitate discussions and ensure everyone's voices are heard.
+
 Demarquies: strength excels in troubleshooting and problem-solving. He can efficiently address technical issues as they arise.
+
 Wajiha: strength has a keen eye for identifying syntax errors, ensuring code quality.
 
 Utilize these strengths by assigning tasks that align with each team member's expertise. For professional development, we aim to enhance skills in areas such as time management, leadership, and technical proficiency.
