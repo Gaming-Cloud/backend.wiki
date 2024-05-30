@@ -1,4 +1,4 @@
-# Cooperation Plan
+# Team Agreement Plan
 
 ## Key Strengths and Development Goals
 
